@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Lista de Tareas</h1>
+
+  <div class="top">
+    <input type="text" id="taskInput" placeholder="Nueva tarea" />
+    <select id="statusSelect">
+      <option value="pendiente">Pendiente</option>
+      <option value="proceso">En proceso</option>
+      <option value="finalizado">Finalizado</option>
+    </select>
+    <button id="addBtn">Agregar</button>
+  </div>
+
+  <div class="tasks" id="taskList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
